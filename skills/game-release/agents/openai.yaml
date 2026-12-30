@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Release"
+  short_description: "Check a browser build and prepare it for release"
+  default_prompt: "Use $game-release to stage and check my game for a static web release."

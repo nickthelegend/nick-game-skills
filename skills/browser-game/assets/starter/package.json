@@ -1,0 +1,6 @@
+{
+  "name": "switchback",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test tests/ride.mjs tests/timing.mjs" }
+}

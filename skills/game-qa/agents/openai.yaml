@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game QA"
+  short_description: "Playtest browser controls, outcomes and frame pacing"
+  default_prompt: "Use $game-qa to play through my game and collect evidence of any regressions."

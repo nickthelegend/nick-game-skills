@@ -1,0 +1,55 @@
+# Playable briefs and production prompts
+
+Pick a brief and replace its nouns, stakes and art direction. For an existing project, add the relevant change prompt to the current task. Keep the user’s constraints above these examples.
+
+## Whole games
+
+**Realistic 3D · Last ferry**
+
+> Build a playable downhill courier ride on a rainy coastal road. Deliver a sealed parcel before the ferry leaves. Braking protects the parcel on cobbles but costs time. Put the ferry light in view on the first bend and reveal a short, risky boardwalk on the second. Use wet stone reflections, readable road edges, a damped chase camera and tire sounds that cut on takeoff. Include keyboard and touch controls, a recovery point and instant retry. Replay a clean run and a late delivery. Inspect screenshots approaching the fork and landing on the pier. Deliver the tested local build.
+
+**Painterly 2D · Paper weather**
+
+> Pilot a folded glider between rooftop gardens. Press to fold and dive, release to unfold and catch an updraft. Deliver three seeds in order without tearing both wings. Teach the first thermal over a forgiving roof. Paint the city in layered indigo washes with warm paper edges and wind ribbons that show direction. Keep all hit shapes readable at phone width. Demonstrate a full delivery, a missed roof, a pause mid-dive and a retry.
+
+**Pixel puzzle · Wick keeper**
+
+> Make a turn-based lantern puzzle on a 9 by 7 grid. Each step melts the tile behind you. Light both lamps and get back to the jetty. Use chunky ink shadows, amber flames and cracks that communicate the next collapse without relying on hue. Provide keyboard and tap movement, undo and restart. Show the shortest legal path for each level in the tests. Keep hints optional.
+
+**Stylized tactics · Salt orchard**
+
+> Build a small hex strategy game about sheltering saplings from a moving salt front. Each turn choose between planting a windbreak or hauling water. Show the next wind direction before commitment. Use matte ceramic terrain and carved icons. Finish after six storms and score surviving trees. Include a fixed seed, legal move previews, undo before commitment and two competing strategies tested on the same map.
+
+**Cozy sandbox · Pocket observatory**
+
+> Make a quiet tabletop star garden. Drag lenses to split beams and grow glass flowers. Each bloom changes the shadow it casts. Give the glass a pale reflection, keep beams legible against charcoal and make new growth easy to spot with motion reduced. Offer snap, rotate, undo and local save. Reopen a saved arrangement and prove the same flowers return. No timer or forced failure.
+
+**High-speed arcade · Relay diver**
+
+> Build a one-button diving game with graphic silhouettes. Hold to steer deeper, release to rise. Route through three signal gates to recharge your oxygen. Each pickup narrows the next gate but extends the trip. Show upcoming gates on a small screen, keep warning sounds paired with visible cues, and let the player retry with one press. Test a missed gate at maximum speed.
+
+## Ten engine exercises
+
+These extend the [original nick-skills prompts](https://github.com/nickthelegend/nick-skills/blob/4a61c66daa6f5f968585c2cb60f7fb69a6ea412f/skills/game-making-skill/references/prompts.md) with evidence requirements. Keep the installed version and existing project layout.
+
+| Tool | Prompt |
+|---|---|
+| Godot | Let a forest spirit hop across nine logs and collect fireflies. Measure horizontal range from the jump controller, size each required gap below it, and test a buffered jump and a water reset. |
+| Three.js | Hide a mountain lake behind a crest and reveal it through the trees during a run. Ease the lens over distance. Capture just before, at and after the crest without taking control away. |
+| Rapier | Add swimming drag and buoyancy that eases near the surface. Release input eight metres down. Trace depth and vertical velocity through surfacing, then test against a wall. |
+| Babylon.js | Light a flooded cave with a moon shaft and emissive blue fungi. Check the route with bloom disabled and compare the water reflection against the real exit. |
+| Blender | Model a fallen tree with arching roots and moss. Keep the walkable top aligned with a simple collider. Export GLB, reimport, and measure its size and clearance beside the actor. |
+| PixiJS | On acorn pickup flash gold at the edge and pulse the count. Bind it to one pickup event. Collect three in quick succession and verify the total and the reduced-motion version. |
+| Bevy | Seed wildflower patches beside a winding trail. Share mesh and material handles. Assert that the nearest flower stays outside the walkable corridor and repeat with the same seed. |
+| React Three Fiber | Build a cliff with five layers of misty peaks. Keep frame updates outside React state. Move from foreground to overlook and check memory after remount. |
+| Drei | Ease a glider camera through a bank, preserve the horizon in reduced motion and check lens clearance near a cliff. Keep a single camera owner when controls mount or unmount. |
+| PlayCanvas | Boost a glider on forward crossings of glowing rings. Intersect each swept segment with the ring plane and check aperture distance. Test a fast pass, a miss, a reverse and a repeated overlap. |
+
+## Narrow change prompts
+
+- **Feel.** Replay a missed input on the same seed. Trace press, acceptance, first visible response and outcome. Tune one variable. Compare before and after and keep the regression test.
+- **Look.** Capture the approach, most crowded action and result at phone and desktop sizes. Mark where your eye goes first. Fix the visual cue that competes with the next decision and capture the same frames again.
+- **Sound.** Map the most important action to a single sound and a visible response. Test mute before start, resume and repeated collisions. Explain which sounds are generated and which are licensed.
+- **Speed.** Record median, p95 and worst frame interval in a busy section. Isolate pixel cost from simulation and draw submission. Apply one measured fix and repeat the same run.
+- **Port.** Transfer one encounter to the target engine. Write down axes, units, timestep and input mapping first. Match the input trace and outcome before matching decoration.
+- **Release.** Stage only runtime files and required notices. Test a cold load at the hosting prefix and a late resource request. Report the largest files, controls and any test gaps. Prepare a deploy command for the intended environment and keep publication within the request.

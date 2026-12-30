@@ -1,0 +1,37 @@
+---
+name: game-studio
+description: Turn an idea, reference or prototype into a playable original game, or lead a multi-part overhaul from core loop to tested build. Use for end-to-end 2D and 3D game development, engine selection or coordinating gameplay, art, audio, testing and delivery. For a focused fix, use the relevant specialist directly.
+---
+
+# Game studio
+
+Open the existing project before choosing technology. Find its entry point, input map, build command, save format, target device and any working gameplay. Try the shortest path through the current game. Preserve intentional choices. When asked only for a design, critique or prompt, deliver that scope.
+
+## From a one-line idea
+
+Infer sensible defaults from the brief. Ask only when a missing choice materially changes the deliverable. For an open build, state the most important assumption and get to a playable loop.
+
+1. **Write a playable promise.** “You pilot a paper boat through a storm. Open your sail for speed, close it to pass between bells. Reach the lighthouse with one fold intact.” Specify who acts, the competing incentives, the consequence, objective, recovery path and device. For a relaxing sandbox, define a satisfying transformation, persistence and undo.
+2. **Choose a moment to prove.** Sketch the view one decision before it happens. Show the target, danger and route. State one visual rule and one control rule. Use [briefs and production prompts](references/prompts.md) for examples.
+3. **Choose a fitting stack** with [the tool guide](references/tools.md). Build for the web when a shareable link fits. Keep native, editor and Rust projects in their own toolchains. Use a starter when its camera, loop or infrastructure will help.
+4. **Make the decision work first.** Separate input → rules → events → presentation. Keep one owner for world coordinates, thresholds and outcomes. Feed ordinary inputs through start, success, setback, pause and retry as appropriate. Preserve a failing case before fixing it. Test rules without a graphics device.
+5. **Grow the slice.** Teach the verb safely, change one constraint, combine two familiar pressures, then provide relief. Spend art time where the camera lingers. Add an identifiable silhouette, depth, contact, motion with a cause and a sound paired with a visible change. Test a quiet view and the busiest frame.
+6. **Play and revise.** Try a novice path, a skilled path and an unexpected input. Name the worst problem observed, fix it and replay the same moment. Recheck focus loss, a small display and a fresh run. Measure before reducing quality.
+7. **Deliver the requested build.** Include a run command or verified link, controls, outcomes and untested targets. Keep it local unless publishing is authorized. For deployment, verify the target and the remote build after upload.
+
+## Pick the relevant specialists
+
+Open only the relevant sibling skills. If installed alone, use the loop above and the local references. All specialists can work independently.
+
+| Need | Skill | First useful deliverable |
+|---|---|---|
+| Pacing, difficulty, levels or progression | [game-design](../game-design/SKILL.md) | An encounter and a counterexample to test |
+| Sprite games, puzzles, arcade or touch | [game-2d](../game-2d/SKILL.md) | Canvas starter or a scene in the existing engine |
+| Browser 3D, traversal or exploration | [browser-game](../browser-game/SKILL.md) | Three.js route, lighting and replay |
+| Models, UI or composition | [game-art-direction](../game-art-direction/SKILL.md) | A style brief and matched screenshots |
+| Feel, contacts, vehicles or rigid bodies | [game-physics](../game-physics/SKILL.md) | A fixed-step trace or Jolt drop test |
+| Sound effects, ambience or mixing | [game-audio](../game-audio/SKILL.md) | An audible and visible interaction with mute |
+| Automated play or frame pacing | [game-qa](../game-qa/SKILL.md) | Assertions, captures and timings |
+| Web packaging or deployment | [game-release](../game-release/SKILL.md) | An inspected build directory and verified handoff |
+
+For parallel work use the [shared contract](references/contract.md). For a native project replace browser checks with engine tests, export presets and a real run of the exported build. Distinguish compilation from playtesting.

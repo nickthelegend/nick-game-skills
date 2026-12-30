@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Physics"
+  short_description: "Tune movement, rigid bodies and collision response"
+  default_prompt: "Use $game-physics to reproduce and fix a collision that fails at high speed."

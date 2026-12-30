@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Audio"
+  short_description: "Create responsive sound effects and ambience"
+  default_prompt: "Use $game-audio to add grounded movement sounds, impact cues and a mute control."

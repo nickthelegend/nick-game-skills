@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Art Direction"
+  short_description: "Direct the look of gameplay and compare frames"
+  default_prompt: "Use $game-art-direction to improve the lighting and readability of my gameplay captures."

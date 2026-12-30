@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Browser Game"
+  short_description: "Build and tune a Three.js game in the browser"
+  default_prompt: "Use $browser-game to build a playable 3D trail ride with a chase camera and replay tests."

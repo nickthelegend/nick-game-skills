@@ -1,0 +1,4 @@
+interface:
+  display_name: "2D Game Builder"
+  short_description: "Build a playable Canvas, PixiJS or Phaser game"
+  default_prompt: "Use $game-2d to build a touch-friendly illustrated arcade game."

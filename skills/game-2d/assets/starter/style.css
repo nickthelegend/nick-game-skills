@@ -1,0 +1,79 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+:root { --ivory: #fff2cc; --night: #211934; --gold: #ffda76 }
+body {
+  margin: 0; overflow: hidden; color: var(--ivory); background: var(--night);
+  font-family: system-ui, sans-serif; user-select: none; -webkit-user-select: none;
+}
+#game, #menu { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none }
+#tools, #hud {
+  display: flex; position: fixed; align-items: center; gap: 8px;
+  top: max(12px, env(safe-area-inset-top)); z-index: 2;
+}
+#tools { right: max(16px, env(safe-area-inset-right)) }
+#hud { left: max(16px, env(safe-area-inset-left)); height: 44px; gap: 22px; font-size: 20px }
+#lives { letter-spacing: .12em; color: #ffa794 }
+.star { color: var(--gold); font-size: 1.2em }
+#route { position: fixed; inset: auto 0 0; height: 5px; background: #160f2b99 }
+#route div { height: 100%; background: var(--gold); transform-origin: 0 0 }
+button {
+  border: 0; cursor: pointer; touch-action: manipulation; color: inherit; font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible { outline: 3px solid white; outline-offset: 5px }
+button:active { transform: translateY(2px) }
+#tools button {
+  display: grid; place-items: center; width: 44px; height: 44px;
+  border-radius: 50%; background: #231d4399; border: 1px solid #fff5db6b;
+}
+#tools button:hover { background: #231d43 }
+#tools svg { width: 23px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+#sound[aria-pressed="false"] #on, #sound[aria-pressed="true"] #off { display: none }
+#menu {
+  display: grid; align-items: center; padding-left: 9%;
+  background: linear-gradient(90deg,#15102fc7, #25164470 40%, transparent 70%);
+}
+section { width: max-content; max-width: 100% }
+.eyebrow {
+  display: flex; align-items: center; gap: .9em; font-size: clamp(11px, 1.15vw, 16px);
+  font-weight: 800; text-transform: uppercase; letter-spacing: .24em; color: var(--gold);
+}
+.eyebrow i { width: 2.4em; height: 5px; border-block: 1px solid currentColor; transform: skew(-30deg) }
+h1 {
+  margin: .06em 0 .21em -.04em; font: italic bold clamp(36px, min(11.5vw, 26vh), 218px)/1 Georgia, serif;
+  text-shadow: .02em .035em #b6433d, .026em .055em #281b35; letter-spacing: -.06em;
+}
+p { margin: 0; font-size: clamp(16px, 1.6vw, 23px); font-weight: 550; line-height: 1.5; text-shadow: 0 1px 6px #36152b }
+#action {
+  margin: clamp(18px,4.4vh,46px) 0 16px; color: var(--night); background: var(--gold);
+  padding: .85em 1.8em; font-weight: 800; border-radius: 9px;
+  font-size: clamp(17px,1.4vw,24px); box-shadow: 0 4px #d3663b;
+}
+#action::after { content: ' ➜'; padding-left: .75em }
+#action:hover { background: var(--ivory) }
+#help { font-size: clamp(13px,1.1vw,17px) }
+#menu.result {
+  background: #15102fb8; justify-items: center; padding: 0; text-align: center;
+}
+.result .eyebrow { justify-content: center }
+.result h1 { font-size: clamp(46px, min(11vw, 18vh), 150px) }
+@media (max-width: 669px) and (orientation: portrait) {
+  #menu {
+    align-items: end; justify-items: center; text-align: center; padding: 0 0 max(6vh,env(safe-area-inset-bottom));
+    background: linear-gradient(0deg,#17112ef2, #211739ab 32%, transparent 64%);
+  }
+  .eyebrow { justify-content: center }
+  #menu.result { align-items: center }
+  h1 { font-size: min(23vw, 13vh) }
+  #message { font-size: 16px }
+  #action { margin-top: 20px }
+  #hud { gap: 12px; font-size: 17px }
+}
+@media (max-height: 440px) {
+  #menu { padding-left: 6% }
+  #tools, #hud { top: 5px }
+  #hud { font-size: 16px }
+  h1 { font-size: min(19vh, 11.5vw) }
+  #action { margin: 12px 0; padding: .58em 1.25em }
+  p { font-size: 15px }
+}

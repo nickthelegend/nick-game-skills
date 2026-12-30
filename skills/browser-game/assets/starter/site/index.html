@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Switchback · Pine Ridge</title>
+<link rel="icon" href="data:,">
+<link rel="modulepreload" href="vendor/three.module.js">
+<link rel="modulepreload" href="vendor/three.core.js">
+<link rel="stylesheet" href="./trail.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-label="Downhill trail on Pine Ridge"></canvas>
+<div id="hud">
+  <div class="time"><i></i> s</div>
+  <div class="speed"><b></b> km/h</div>
+  <div id="cue" role="status"></div>
+  <button id="pause" aria-label="Pause">Ⅱ</button>
+  <div id="pad">
+    <button data-code="KeyA" aria-label="Steer left">‹</button>
+    <button data-code="KeyD" aria-label="Steer right">›</button>
+    <button data-code="KeyS">Brake</button>
+    <button data-code="Space">Jump</button>
+  </div>
+  <u></u>
+</div>
+<section id="menu">
+  <div class="brand">
+    <svg width="40" height="23" viewBox="0 0 40 23" aria-hidden="true"><path d="M1 22 14 3l4 6-9 13zm12 0L27 1l12 21H27l-3-5h6l-4-6-7 11z" fill="currentColor"/></svg>
+    PINE RIDGE &nbsp; / &nbsp; DOWNHILL
+  </div>
+  <h1>Switchback</h1>
+  <div id="stats"></div>
+  <p id="text" aria-live="polite">Stay on the trail to the finish. Pedal with W, brake with S and steer with A / D. Hold Space, then release at the jump. Esc pauses.</p>
+  <div class="actions">
+    <button id="go" disabled>Preparing trail…</button>
+    <button id="mute" aria-pressed="false">Sound on</button>
+  </div>
+</section>
+<script type="module">
+  import('./js/main.js').catch(error=>{
+    document.querySelector('#text').textContent='Could not load the trail. Check WebGL 2 support and open the game through a local server.'
+    document.querySelector('#go').textContent='Unavailable'
+    console.error(error)
+  })
+</script>
+</body>
+</html>

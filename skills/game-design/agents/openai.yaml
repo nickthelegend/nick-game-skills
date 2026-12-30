@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Design"
+  short_description: "Design fair levels, decisions and progression"
+  default_prompt: "Use $game-design to design a level that teaches my central mechanic and checks for traps."

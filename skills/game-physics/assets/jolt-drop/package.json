@@ -1,0 +1,12 @@
+{
+  "name": "jolt-drop",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test drop.test.mjs",
+    "start": "node demo.mjs"
+  },
+  "dependencies": {
+    "jolt-physics": "1.1.2"
+  }
+}

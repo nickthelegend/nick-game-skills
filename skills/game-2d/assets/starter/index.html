@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#201f44">
+  <title>Skylark · A sunset flight</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Skylark, an airship flying through mountain passes" aria-describedby="help"></canvas>
+  <div id="hud" hidden>
+    <strong><span class="star">✦</span> <span id="score"></span></strong>
+    <span id="lives"></span>
+  </div>
+  <div id="tools">
+    <button id="sound" aria-label="Sound effects" aria-pressed="false" title="Toggle sound effects">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9h4l5-5v16l-5-5H3Z"/>
+        <path id="off" d="m16 10 5 5m-5 0 5-5"/>
+        <path id="on" d="M16 9q3 3 0 6m3-9q5 6 0 12"/>
+      </svg>
+    </button>
+    <button id="pause" aria-label="Pause flight" title="Pause flight (P)" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12" stroke-width="3"/></svg>
+    </button>
+  </div>
+  <div id="route" hidden><div></div></div>
+  <main id="menu">
+    <section>
+      <div class="eyebrow"><i></i><span id="tag">Sunset passage</span><i></i></div>
+      <div aria-live="polite">
+        <h1 id="title">Skylark</h1>
+        <p id="message"></p>
+      </div>
+      <button id="action">Start flight</button>
+      <p id="help">↑ ↓ or W S &nbsp; · &nbsp; Drag to steer</p>
+    </section>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

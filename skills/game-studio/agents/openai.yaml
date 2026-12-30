@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Studio"
+  short_description: "Take a game from brief to a tested build"
+  default_prompt: "Use $game-studio to build and playtest an original game from my idea."
