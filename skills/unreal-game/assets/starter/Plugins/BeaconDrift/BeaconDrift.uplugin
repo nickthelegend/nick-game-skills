@@ -1,0 +1,16 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0",
+    "FriendlyName": "Beacon Drift",
+    "Description": "An asset-free, single-player arcade course for a dedicated map.",
+    "Category": "Gameplay",
+    "CanContainContent": false,
+    "Modules": [
+        {
+            "Name": "BeaconDrift",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}

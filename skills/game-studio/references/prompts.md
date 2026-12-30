@@ -28,6 +28,20 @@ Pick a brief and replace its nouns, stakes and art direction. For an existing pr
 
 > Build a one-button diving game with graphic silhouettes. Hold to steer deeper, release to rise. Route through three signal gates to recharge your oxygen. Each pickup narrows the next gate but extends the trip. Show upcoming gates on a small screen, keep warning sounds paired with visible cues, and let the player retry with one press. Test a missed gate at maximum speed.
 
+## Native engine briefs
+
+**Unreal Engine 5 · Thunder shelf**
+
+> Build a third-person rescue route across a storm-damaged mountain station. Use a dedicated map. Keep the existing character input and camera. Expose bridge timing and checkpoint placement to a Blueprint designer. The player can brace against gusts or sprint to the next shelter. Telegraph gusts in the cable tension, sound and a contrasting pennant. Stage the first shelter so a new player can see the route without a floating arrow. Test a fall during a gust, respawn and a clean crossing. Compare the most crowded view on high and low settings and boot the cooked map in a Development package.
+
+**Unity 6 · Drift courier**
+
+> Build a stylized harbor courier game for landscape touch and keyboard in my Unity project. Keep my active pipeline. The player drifts around a buoy to charge a short boost. Show the charging arc in the water and with a HUD shape. Put handling values in editable data and create a reusable buoy prefab. Keep effects out of collision decisions. Test a boost on the last valid tick and a restart while turning. Check the first scene in the selected Build Profile, then profile one complete route on the target.
+
+**Godot 4 · Bell foundry**
+
+> Make an original pixel platformer about carrying a heavy bell through a foundry. A light jump reaches a ledge, a loaded jump cracks a floor. Telegraph the different surfaces before the first irreversible fall. Give level designers reusable scenes for hinges and lifts. Drive one loss and one successful delivery in a headless scene test. Verify the same landing at two viewport sizes and open the exported build.
+
 ## Ten engine exercises
 
 These extend the [original nick-skills prompts](https://github.com/nickthelegend/nick-skills/blob/4a61c66daa6f5f968585c2cb60f7fb69a6ea412f/skills/game-making-skill/references/prompts.md) with evidence requirements. Keep the installed version and existing project layout.

@@ -9,6 +9,10 @@
     "play:3d": "node skills/game-qa/scripts/serve.mjs skills/browser-game/assets/starter/site 5220",
     "play:2d": "node skills/game-qa/scripts/serve.mjs skills/game-2d/assets/starter 5221",
     "test": "node scripts/test.mjs",
+    "inspect": "node skills/game-studio/scripts/inspect.mjs",
+    "check:unity": "node skills/unity-game/scripts/check.mjs",
+    "check:unreal": "node scripts/check-native.mjs unreal",
+    "check:godot": "node scripts/check-native.mjs godot",
     "smoke": "node scripts/smoke.mjs"
   },
   "devDependencies": {

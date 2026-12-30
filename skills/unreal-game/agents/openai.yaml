@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unreal Engine Game Development"
+  short_description: "Build UE5 games with C++ and Blueprints"
+  default_prompt: "Use $unreal-game to build a playable Unreal Engine 5 map and verify input, failure, restart and packaged play."

@@ -6,3 +6,13 @@ qa/
 .wrangler/
 dist/
 __pycache__/
+.godot/
+.vs/
+bin/
+obj/
+Library/
+Temp/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/

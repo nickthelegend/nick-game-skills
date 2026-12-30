@@ -11,6 +11,8 @@ Start from one reproducible maneuver. Capture its inputs and the result that fee
 
 Preserve a working engine and its simulation loop. Choose the smallest model that makes the maneuver believable.
 
+In Unreal, Unity or Godot, begin with the built-in movement and physics components in that project. Reuse the timing and contact experiments below with the engine's own physics step. A character controller, animation root motion and a rigid body need an explicit handoff if they control the same actor. Use the standalone Jolt example for a separate experiment when useful.
+
 | Need | Approach |
 | --- | --- |
 | Precise jumps, dashes, lane changes or assisted steering | Own the velocity curve in a small controller. Sweep its collider along each displacement. |

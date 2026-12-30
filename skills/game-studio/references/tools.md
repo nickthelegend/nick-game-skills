@@ -8,8 +8,12 @@ Existing projects keep their renderer and lockfile. For new work choose one engi
 | First-person trail, driving, flight | Three.js + pure JS movement + DOM HUD | Jolt for loose bodies, mesh BVH for terrain queries |
 | React application | React Three Fiber + Three.js | Drei for loading and instances, Rapier for bodies |
 | Editor-driven web world | PlayCanvas or Babylon.js | Inspect first load and low-end behavior before adding effects |
-| Desktop export or gamepad-first adventure | Godot | Native export templates and an asset importer |
+| High-detail 3D world, Blueprint design or a native C++ team | [Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/) | Measure lighting, geometry and streaming on the weakest target before expanding the map |
+| Component-driven 2D/3D, C# team or a mobile build | [Unity](https://docs.unity3d.com/6000.0/Documentation/Manual/) | Match render pipeline, input backend and Build Profile to the actual project |
+| Lightweight 2D/3D, GDScript or open source editor workflow | Godot | Target-specific exports and scene checks |
 | Rust simulation with many entities | Bevy | Cargo tests for systems, a renderer for the playable client |
+
+Use [engine handoff](engines.md) for existing native projects, ports and proof requirements. Check current engine and third-party asset terms for the intended distribution.
 
 ## The 24 tools from the game brief
 

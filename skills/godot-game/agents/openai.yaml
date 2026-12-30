@@ -1,0 +1,4 @@
+interface:
+  display_name: "Godot Game Development"
+  short_description: "Create, playtest and export Godot games"
+  default_prompt: "Use $godot-game to build a Godot game, test the main scene and check the exported build."

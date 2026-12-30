@@ -1,11 +1,15 @@
 ---
 name: game-studio
-description: Turn an idea, reference or prototype into a playable original game, or lead a multi-part overhaul from core loop to tested build. Use for end-to-end 2D and 3D game development, engine selection or coordinating gameplay, art, audio, testing and delivery. For a focused fix, use the relevant specialist directly.
+description: Turn an idea or prototype into a tested original game in Unreal Engine, Unity, Godot or the browser. Use for end-to-end game production, engine choice, porting a mechanic, or coordinating gameplay, art, audio, tests and delivery. For a focused engine task, use its specialist directly.
 ---
 
 # Game studio
 
 Open the existing project before choosing technology. Find its entry point, input map, build command, save format, target device and any working gameplay. Try the shortest path through the current game. Preserve intentional choices. When asked only for a design, critique or prompt, deliver that scope.
+
+## Identify the target
+
+Honor the requested engine and the project's pinned version. For an unfamiliar project, run `node scripts/inspect.mjs PATH_TO_PROJECT` from this skill directory with Node 22+. Add `--json` for a structured report. It reads a single root without running project code. Check the actual startup scene, renderer, input and target in the editor. If the user requests a port, keep the original playable while proving one encounter in the new project. See [engine handoff and acceptance checks](references/engines.md).
 
 ## From a one-line idea
 
@@ -25,6 +29,9 @@ Open only the relevant sibling skills. If installed alone, use the loop above an
 
 | Need | Skill | First useful deliverable |
 |---|---|---|
+| Unreal Engine, Blueprints or C++ | [unreal-game](../unreal-game/SKILL.md) | A dedicated map, game mode and tested rule set |
+| Unity, C# or prefabs | [unity-game](../unity-game/SKILL.md) | An editable scene with input and validation |
+| Godot, GDScript or scene resources | [godot-game](../godot-game/SKILL.md) | A launchable project with a headless scene test |
 | Pacing, difficulty, levels or progression | [game-design](../game-design/SKILL.md) | An encounter and a counterexample to test |
 | Sprite games, puzzles, arcade or touch | [game-2d](../game-2d/SKILL.md) | Canvas starter or a scene in the existing engine |
 | Browser 3D, traversal or exploration | [browser-game](../browser-game/SKILL.md) | Three.js route, lighting and replay |
@@ -34,4 +41,4 @@ Open only the relevant sibling skills. If installed alone, use the loop above an
 | Automated play or frame pacing | [game-qa](../game-qa/SKILL.md) | Assertions, captures and timings |
 | Web packaging or deployment | [game-release](../game-release/SKILL.md) | An inspected build directory and verified handoff |
 
-For parallel work use the [shared contract](references/contract.md). For a native project replace browser checks with engine tests, export presets and a real run of the exported build. Distinguish compilation from playtesting.
+For parallel work use the [shared contract](references/contract.md). For native projects, use the engine specialist's input, simulation, sound, packaging and testing paths. Playwright and the static server apply to web targets. Describe each proof separately, from portable rules through editor import to launching the packaged game.

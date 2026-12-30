@@ -4,6 +4,15 @@ import { join, dirname } from 'node:path'
 import assert from 'node:assert/strict'
 
 const tests = ['scripts/setup.test.mjs']
+function checkLinks(path) {
+  const text = readFileSync(path, 'utf8')
+  for (const m of text.matchAll(/\]\(([^)\s]+)\)/g)) {
+    const ref = m[1].split('#')[0]
+    if (ref && !/^https?:/.test(ref))
+      assert.ok(existsSync(join(dirname(path), decodeURIComponent(ref))), path + ' references ' + ref)
+  }
+}
+checkLinks('README.md')
 function check(dir) {
   for (const file of readdirSync(dir, { withFileTypes: true })) {
     const path = join(dir, file.name)
@@ -14,17 +23,7 @@ function check(dir) {
       (/^(ride|timing)\.mjs$/.test(file.name) && dir.endsWith('tests'))
     )
       tests.push(path)
-    else if (file.name.endsWith('.md')) {
-      const text = readFileSync(path, 'utf8')
-      for (const m of text.matchAll(/\]\(([^)\s]+)\)/g)) {
-        const ref = m[1].split('#')[0]
-        if (ref && !/^https?:/.test(ref))
-          assert.ok(
-            existsSync(join(dirname(path), decodeURIComponent(ref))),
-            path + ' references ' + ref,
-          )
-      }
-    }
+    else if (file.name.endsWith('.md')) checkLinks(path)
   }
 }
 for (const name of readdirSync('skills')) {
