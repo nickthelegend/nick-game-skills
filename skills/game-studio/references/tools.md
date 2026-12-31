@@ -15,6 +15,10 @@ Existing projects keep their renderer and lockfile. For new work choose one engi
 
 Use [engine handoff](engines.md) for existing native projects, ports and proof requirements. Check current engine and third-party asset terms for the intended distribution.
 
+## Reuse an existing system
+
+For shaders and effects, generated maps, web engines, physics, input, multiplayer or single-file delivery, see [20 GitHub projects by task](reuse.md). It includes integration checks, license exceptions and a [jet-ski race brief](prompts.md#jet-ski-race). Seven projects overlap the lists below. The guide explains how to combine them without installing the entire catalog.
+
 ## The 24 tools from the game brief
 
 The **ride** marker comes from the Down the Wall tool list supplied with the original brief. It identifies tools used in that project. Each tool here is optional. Check license and service terms before distribution. Popularity changes and is a poor performance test.

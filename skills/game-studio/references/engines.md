@@ -9,6 +9,8 @@ node scripts/inspect.mjs "/path/to/game" --json
 
 It reads conventional manifests and selected simple settings from one directory. No engine process runs. It cannot resolve editor state, inherited defaults, asset GUIDs, platform overrides or conditional build code. Check the actual target in the editor or the build configuration. A staged set of plugin files alone has no project version.
 
+For web projects, `declaredLibraries` reports recognized names in `dependencies` and `devDependencies`. Check [integration tests and license cautions](reuse.md) for tools you find. The survey does not resolve aliases, lockfiles, vendored scripts or offline generators. A helper such as Anime.js alone does not establish a game engine. LittleJS can support either 2D or 3D.
+
 | Root marker | What to establish first | What can mislead |
 |---|---|---|
 | Unity `ProjectSettings/ProjectVersion.txt` | Editor revision, [package manifest](https://docs.unity3d.com/6000.0/Documentation/Manual/upm-manifestPrj.html), active input backend, startup scene and Build Profile | A [quality-level pipeline override](https://docs.unity3d.com/6000.0/Documentation/Manual/srp-setting-render-pipeline-asset.html) can change the renderer. The global scene list can differ from a profile. |

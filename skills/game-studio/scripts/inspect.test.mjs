@@ -80,3 +80,38 @@ test('malformed manifests report uncertainty, and a canvas alone is ambiguous', 
   assert.equal(report.notes.length, 1)
   assert.equal(inspect(fixture(t, {})).projects.length, 0)
 })
+
+test('the racing stack reports direct helpers once and keeps the existing renderer', (t) => {
+  const path = fixture(t, {
+    'package.json': JSON.stringify({
+      dependencies: { three: 'x', '@dimforge/rapier3d-compat': 'x', postprocessing: 'x', zzfx: 'x' },
+      devDependencies: { 'vite-plugin-singlefile': 'x', three: 'x', unrelated: 'private' },
+      scripts: { build: 'untrusted command' },
+    }),
+  })
+  const [p] = inspect(path).projects
+  assert.equal(p.skill, 'browser-game')
+  assert.deepEqual(p.declaredLibraries, [
+    'three', 'postprocessing', '@dimforge/rapier3d-compat', 'zzfx', 'vite-plugin-singlefile',
+  ])
+  assert.deepEqual(p.commands, ['build'])
+  assert.match(p.next.join(' '), /offline/)
+  assert.doesNotMatch(JSON.stringify(p), /private|untrusted command|LYGIA/)
+})
+
+test('helpers preserve uncertainty and surface applicable release checks', (t) => {
+  const pkg = JSON.stringify({ dependencies: { lygia: 'x', animejs: 'x', nipplejs: 'x', trystero: 'x' } })
+  const [p] = inspect(fixture(t, { 'package.json': pkg, 'index.html': '<canvas></canvas>' })).projects
+  assert.equal(p.skill, 'game-studio')
+  assert.deepEqual(p.declaredLibraries, ['lygia', 'animejs', 'nipplejs', 'trystero'])
+  assert.match(p.next.join(' '), /LYGIA commercial/)
+  const native = inspect(fixture(t, { 'package.json': pkg, 'Town.uproject': '{}' }))
+  assert.deepEqual(native.projects.map((project) => project.engine), ['Unreal'])
+})
+
+test('LittleJS is recognized without guessing the dimensions of a project', (t) => {
+  const [p] = inspect(fixture(t, { 'package.json': '{"dependencies":{"littlejsengine":"x"}}' })).projects
+  assert.equal(p.engine, 'Web')
+  assert.equal(p.skill, 'game-studio')
+  assert.deepEqual(p.declaredLibraries, ['littlejsengine'])
+})

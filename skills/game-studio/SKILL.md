@@ -1,6 +1,6 @@
 ---
 name: game-studio
-description: Turn an idea or prototype into a tested original game in Unreal Engine, Unity, Godot or the browser. Use for end-to-end game production, engine choice, porting a mechanic, or coordinating gameplay, art, audio, tests and delivery. For a focused engine task, use its specialist directly.
+description: Turn an idea or prototype into a tested original game in Unreal Engine, Unity, Godot or the browser. Use for end-to-end production, engine choice, finding and combining reusable game libraries, porting mechanics, playtesting and delivery. For a focused engine task, use its specialist directly.
 ---
 
 # Game studio
@@ -17,7 +17,7 @@ Infer sensible defaults from the brief. Ask only when a missing choice materiall
 
 1. **Write a playable promise.** “You pilot a paper boat through a storm. Open your sail for speed, close it to pass between bells. Reach the lighthouse with one fold intact.” Specify who acts, the competing incentives, the consequence, objective, recovery path and device. For a relaxing sandbox, define a satisfying transformation, persistence and undo.
 2. **Choose a moment to prove.** Sketch the view one decision before it happens. Show the target, danger and route. State one visual rule and one control rule. Use [briefs and production prompts](references/prompts.md) for examples.
-3. **Choose a fitting stack** with [the tool guide](references/tools.md). Build for the web when a shareable link fits. Keep native, editor and Rust projects in their own toolchains. Use a starter when its camera, loop or infrastructure will help.
+3. **Reuse working systems.** Check the engine, project and [tool guide](references/tools.md) before writing a new solver, generator, camera or effect. Use the [20-project integration guide](references/reuse.md) to compare candidates, check licenses and test the smallest useful combination. Keep one owner per system. Keep native projects in their own toolchains.
 4. **Make the decision work first.** Separate input → rules → events → presentation. Keep one owner for world coordinates, thresholds and outcomes. Feed ordinary inputs through start, success, setback, pause and retry as appropriate. Preserve a failing case before fixing it. Test rules without a graphics device.
 5. **Grow the slice.** Teach the verb safely, change one constraint, combine two familiar pressures, then provide relief. Spend art time where the camera lingers. Add an identifiable silhouette, depth, contact, motion with a cause and a sound paired with a visible change. Test a quiet view and the busiest frame.
 6. **Play and revise.** Try a novice path, a skilled path and an unexpected input. Name the worst problem observed, fix it and replay the same moment. Recheck focus loss, a small display and a fresh run. Measure before reducing quality.

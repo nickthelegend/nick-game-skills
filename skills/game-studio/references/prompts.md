@@ -4,6 +4,16 @@ Pick a brief and replace its nouns, stakes and art direction. For an existing pr
 
 ## Whole games
 
+### Jet-ski race
+
+> /game-studio Build an original jet-ski race through a tidal harbor for desktop and mobile browsers. Use Three.js for the world, Rapier for hull collisions, postprocessing for restrained bloom and color, and ZzFX for short effects. Reuse compatible project code and check upstream licenses before adding packages. Give me rolling waves that lift the hull, drifting spray, a third-person chase camera, a limited nitro boost, AI rivals and a local best-times leaderboard. The outside channel is longer but carries more boost. Show the next gate from both routes.
+>
+> Start the production build in a browser. Finish a race with keyboard and touch, miss a gate, hit a pier at full boost and restart while steering. Verify the clock and saved results. Capture the fork, collision and finish, and measure frame times through the busiest spray. Fix the worst issue and replay the same run. Deliver the shareable web build, controls, notices and evidence. Tell me which devices you actually tested.
+
+Follow the [race integration and release checks](reuse.md#jet-ski-integration). For a copy that opens directly from disk, add “Prove the game works with only the exported HTML file in a fresh folder and the network disabled.”
+
+### More game ideas
+
 **Realistic 3D · Last ferry**
 
 > Build a playable downhill courier ride on a rainy coastal road. Deliver a sealed parcel before the ferry leaves. Braking protects the parcel on cobbles but costs time. Put the ferry light in view on the first bend and reveal a short, risky boardwalk on the second. Use wet stone reflections, readable road edges, a damped chase camera and tire sounds that cut on takeoff. Include keyboard and touch controls, a recovery point and instant retry. Replay a clean run and a late delivery. Inspect screenshots approaching the fork and landing on the pier. Deliver the tested local build.

@@ -11,6 +11,8 @@ Both pictures come from the playable starters. Both games run locally without ex
 
 **[Engine setup](#native-starters)** · **[Prompt library](skills/game-studio/references/prompts.md)** · **[Tool guide](skills/game-studio/references/tools.md)** · **[Art styles](skills/game-art-direction/references/styles.md)** · **[Playtest recipes](skills/game-qa/references/scenarios.md)**
 
+**[Reuse 20 GitHub projects](skills/game-studio/references/reuse.md)** · Choose a library, generator or source example by task. Try the [jet-ski race prompt](skills/game-studio/references/prompts.md#jet-ski-race) for Three.js, Rapier, postprocessing and ZzFX. The guide covers licensing, collision tests, frame pacing and offline delivery.
+
 ## Install
 
 Use Node.js 22.13 or later. Clone the collection, then choose the installer for your agent. No npm install is needed to copy the skills.
@@ -43,7 +45,7 @@ Use `/game-studio` in Claude Code or `$game-studio` in Codex. Tell the agent wha
 
 > $game-art-direction Keep my rules and hitboxes. Make the flooded cave feel hand-painted, with pale reflections under the boat. Compare the same bend before and after in color and grayscale.
 
-The [prompt library](skills/game-studio/references/prompts.md) includes native engine briefs, ten engine exercises and focused prompts for tuning, art, audio, speed, porting and release. The [tool guide](skills/game-studio/references/tools.md) covers the 24 tools in the Down the Wall list plus five from [nick-skills](https://github.com/nickthelegend/nick-skills). Choose what fits the game.
+The [prompt library](skills/game-studio/references/prompts.md) includes native engine briefs, ten engine exercises and focused prompts for tuning, art, audio, speed, porting and release. The [tool guide](skills/game-studio/references/tools.md) covers the 24 tools in the Down the Wall list plus five from [nick-skills](https://github.com/nickthelegend/nick-skills). The [20-project guide](skills/game-studio/references/reuse.md) adds 13 more and revisits seven in context. These are optional references. Installing the skills adds no game dependencies.
 
 ## The skills
 

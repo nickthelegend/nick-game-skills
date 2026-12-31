@@ -142,25 +142,40 @@ export function inspect(folder) {
     (n) => deps.has(n),
   )
   const two = ['phaser', 'pixi.js'].filter((n) => deps.has(n))
+  // LittleJS supports both dimensions. Helpers can also appear in non-game sites.
+  // Only report them once an entry page or a recognized engine identifies a web project.
+  const little = deps.has('littlejsengine')
+  const helpers = [
+    'postprocessing', 'lygia', '00gamedevs-vfx', '@dgreenheck/ez-tree', '@sparkjsdev/spark',
+    '@dimforge/rapier2d', '@dimforge/rapier2d-compat', '@dimforge/rapier3d', '@dimforge/rapier3d-compat',
+    'camera-controls', 'zzfx', 'animejs', 'nipplejs', 'trystero', 'vite-plugin-singlefile',
+  ].filter((n) => deps.has(n))
   const entry = ['index.html', 'site/index.html'].find(has)
   const html = entry ? read(entry) : ''
   const threeMap = /<script[^>]*type=["']importmap["'][^>]*>[^<]*"three"\s*:/i.test(html)
-  if (entry || two.length || three.length) {
+  if (entry || two.length || three.length || little) {
     const hints = three.length || threeMap ? ['browser-game'] : []
     if (two.length) hints.push('game-2d')
+    const next = [
+      'Confirm which scene owns the game loop. A canvas can render either 2D or 3D. Check script definitions before running.',
+    ]
+    if (little || helpers.length)
+      next.push('Check references/reuse.md for integration tests. Verify actual imports and locked versions before adding another library.')
+    if (deps.has('lygia'))
+      next.push('Review LYGIA commercial terms before using its shaders in paid work.')
+    if (deps.has('vite-plugin-singlefile'))
+      next.push('Test the exported HTML alone offline. Check WASM, workers, media and lazy imports.')
     projects.push({
       engine: 'Web',
       skill: hints.length === 1 ? hints[0] : 'game-studio',
       entry: entry ?? null,
-      declaredLibraries: [...three, ...two],
+      declaredLibraries: [...three, ...two, ...(little ? ['littlejsengine'] : []), ...helpers],
       threeImportMap: threeMap,
       hasCanvas: /<canvas\b/i.test(html),
       commands: ['dev', 'start', 'build', 'test', 'preview', 'smoke'].filter(
         (k) => typeof pkg.scripts?.[k] === 'string',
       ),
-      next: [
-        'Confirm which scene owns the game loop. A canvas can render either 2D or 3D. Check script definitions before running.',
-      ],
+      next,
     })
   }
   if (has('Cargo.toml') && /^\s*(?:bevy\s*=|\[dependencies\.bevy\])/m.test(read('Cargo.toml'))) {
