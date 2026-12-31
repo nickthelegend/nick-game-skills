@@ -36,6 +36,8 @@ Open only the relevant sibling skills. If installed alone, use the loop above an
 | Sprite games, puzzles, arcade or touch | [game-2d](../game-2d/SKILL.md) | Canvas starter or a scene in the existing engine |
 | Browser 3D, traversal or exploration | [browser-game](../browser-game/SKILL.md) | Three.js route, lighting and replay |
 | Models, UI or composition | [game-art-direction](../game-art-direction/SKILL.md) | A style brief and matched screenshots |
+| Realistic effects in a playable 3D scene | [game-realism](../game-realism/SKILL.md) | A selection of 20 numbered prompts and matching in-game checks |
+| Blender shot refinement or the frozen tower climb | [refine-better](../refine-better/SKILL.md) | A shot plan, test renders and a refined Blender scene |
 | Feel, contacts, vehicles or rigid bodies | [game-physics](../game-physics/SKILL.md) | A fixed-step trace or Jolt drop test |
 | Sound effects, ambience or mixing | [game-audio](../game-audio/SKILL.md) | An audible and visible interaction with mute |
 | Automated play or frame pacing | [game-qa](../game-qa/SKILL.md) | Assertions, captures and timings |

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Realism"
+  short_description: "Apply and check 20 realistic 3D game effects"
+  default_prompt: "Use $game-realism to make the road look wet and the windows feel inhabited without changing how my game plays."

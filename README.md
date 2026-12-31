@@ -1,6 +1,6 @@
 # nick-game-skills
 
-Twelve game-making skills for **Claude Code and Codex**. Build an original game in **Unreal Engine 5, Unity 6, Godot 4 or the browser**. Start with a one-line idea or bring a specific mechanic, scene or performance problem to an existing project.
+Fourteen game-making skills for **Claude Code and Codex**. Build an original game in **Unreal Engine 5, Unity 6, Godot 4 or the browser**. Start with a one-line idea or bring a specific mechanic, scene or performance problem to an existing project.
 
 | Switchback · Three.js | Skylark · Canvas 2D |
 | --- | --- |
@@ -26,6 +26,7 @@ cd nick-game-skills
 |---|---|
 | Claude Code · `~/.claude/skills` | `node scripts/setup.mjs install claude` |
 | Codex · `$CODEX_HOME/skills` or `~/.codex/skills` | `node scripts/setup.mjs install codex` |
+| Only the realism and Blender skills | `node scripts/setup.mjs install codex game-realism refine-better` or `node scripts/setup.mjs install claude game-realism refine-better` |
 | Add only the three native engine skills to Codex | `node scripts/setup.mjs install codex unreal-game unity-game godot-game` |
 | Selected skills in a project | `node scripts/setup.mjs install ../my-game/.claude/skills game-design game-qa` |
 
@@ -47,6 +48,12 @@ Use `/game-studio` in Claude Code or `$game-studio` in Codex. Tell the agent wha
 
 The [prompt library](skills/game-studio/references/prompts.md) includes native engine briefs, ten engine exercises and focused prompts for tuning, art, audio, speed, porting and release. The [tool guide](skills/game-studio/references/tools.md) covers the 24 tools in the Down the Wall list plus five from [nick-skills](https://github.com/nickthelegend/nick-skills). The [20-project guide](skills/game-studio/references/reuse.md) adds 13 more and revisits seven in context. These are optional references. Installing the skills adds no game dependencies.
 
+### 3D realism and Blender shots
+
+Use `/game-realism` to list the [20 effects](skills/game-realism/references/realism.md) adapted from [@cryptowluha’s examples](https://x.com/cryptowluha/status/2138267182588911958). The numbers match the images. Try `/game-realism 1 18 19` for wet roads, window interiors and motion blur at speed. To print a combined prompt from the repository, run `node skills/game-realism/scripts/prompt.mjs 1 18 19`.
+
+Use `/refine-better` for the [frozen radio tower climb](skills/refine-better/references/frozen-tower.md) in Blender through MCP. Use `/refine-better prompt` to get the original text, or describe another shot to keep its subject and timing. In Codex, use `$game-realism` and `$refine-better`.
+
 ## The skills
 
 | Skill | What it gives you |
@@ -59,6 +66,8 @@ The [prompt library](skills/game-studio/references/prompts.md) includes native e
 | [game-2d](skills/game-2d/SKILL.md) | Skylark, a complete Canvas game with keyboard and touch controls, plus PixiJS and Phaser recipes. |
 | [browser-game](skills/browser-game/SKILL.md) | Switchback, a 3D course, rider, chase camera, forest, speed-based sound, quality scaling and automated pilot. |
 | [game-art-direction](skills/game-art-direction/SKILL.md) | Realistic, stylized, painterly, vector and pixel art workflows, model preparation and an offline screenshot viewer. |
+| [game-realism](skills/game-realism/SKILL.md) | Twenty prompts for materials, light, weather, scale and camera effects with checks during play. |
+| [refine-better](skills/refine-better/SKILL.md) | Refine a Blender shot through test renders. Includes a 14-second first-person tower climb and a Cycles preset. |
 | [game-physics](skills/game-physics/SKILL.md) | Movement tuning, contact and recovery, a runnable Jolt example and guidance for Rapier and mesh queries. |
 | [game-audio](skills/game-audio/SKILL.md) | Sound cue design, a Web Audio impact module, mute and resume checks, howler.js, Tone.js and ZzFX. |
 | [game-qa](skills/game-qa/SKILL.md) | Local server, Playwright runner, real input scenarios, screenshots and frame interval reports. |

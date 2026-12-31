@@ -13,6 +13,7 @@ Design the shot the player must read while making a decision. For an existing ga
 - State the player’s next decision, what must be visible before it, and what can disappear on a small screen. Place the actor, threat and destination in a flat value sketch. Check it from the actual camera.
 - Choose a [style recipe and asset prompt](references/styles.md). Use the user's chosen style. When open, match detail to apparent size and camera distance, then commit to a silhouette language, a light source, and a motion rule. Carry those decisions through menus, icons and effects.
 - For imported models, plants, lighting or an expensive render pass, follow the [3D production checks](references/production.md). Keep source art editable and verify the game loads the final exported files.
+- If installed, use [game-realism](../game-realism/SKILL.md) for specific 3D effects and [refine-better](../refine-better/SKILL.md) for an offline Blender cinematic.
 
 ## Stage the critical moment
 

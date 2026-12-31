@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refine Better"
+  short_description: "Refine Blender scenes with test renders and motion checks"
+  default_prompt: "Use $refine-better to refine the frozen radio tower climb in Blender and compare the test frames."

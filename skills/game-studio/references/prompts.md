@@ -69,6 +69,20 @@ These extend the [original nick-skills prompts](https://github.com/nickthelegend
 | Drei | Ease a glider camera through a bank, preserve the horizon in reduced motion and check lens clearance near a cliff. Keep a single camera owner when controls mount or unmount. |
 | PlayCanvas | Boost a glider on forward crossings of glowing rings. Intersect each swept segment with the ring plane and check aperture distance. Test a fast pass, a miss, a reverse and a repeated overlap. |
 
+## 3D realism and Blender shots
+
+Use the [20 realism prompts](../../game-realism/references/realism.md) individually or together. Each includes a check in motion. The numbers follow the [illustrated examples by @cryptowluha](https://x.com/cryptowluha/status/2138267182588911958).
+
+> /game-realism 1 18 19 Give my city race wet asphalt, believable rooms behind windows and a sense of speed. Preserve the handling. Compare the same corner at rest and at full speed.
+
+> $game-realism 3 5 7 Give my island clear shallows, hazy distant cliffs and backlit palm leaves. Keep the reef hazards visible from the boat.
+
+For an offline cinematic, use [refine-better](../../refine-better/SKILL.md). Its [frozen tower prompt](../../refine-better/references/frozen-tower.md) includes a 14-second shot plan, contact checks and suggested frames to inspect.
+
+> /refine-better prompt
+
+> $refine-better Keep my existing Blender shot. Fix the climber's slipping boots and stiff grip, then compare the same frames before and after.
+
 ## Narrow change prompts
 
 - **Feel.** Replay a missed input on the same seed. Trace press, acceptance, first visible response and outcome. Tune one variable. Compare before and after and keep the regression test.
